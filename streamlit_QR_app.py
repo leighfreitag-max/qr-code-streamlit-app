@@ -8,14 +8,14 @@ import qrcode
 from io import BytesIO
 
 #Add title
-st.title('QR Code Generator :rocket - this is a change to the title:')
+st.title('Generate your own QR Code here!')
 
 #Add App description
 with st.expander("App Description"):
     st.write("""
     This app allows you to generate QR Codes for any url or any text string you want to encode.  QR Codes are generated using the [qrcode](https://pypi.org/project/qrcode/) python package.
     
-    POC: leighfreitag@gmail.com
+    POC: catherine.freitag@nps.edu
     """)
 
 #Add text input
